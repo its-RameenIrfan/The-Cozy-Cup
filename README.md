@@ -4,5 +4,3 @@ A café website developed as an ICT Final Project using HTML and CSS. The Cozy C
 
 # Group Members
 1. Rameen Irfan (26F-0697)
-2. Aalia Mahwash (26F-0688)
-3. Hareem Fatima (26F-0702)
