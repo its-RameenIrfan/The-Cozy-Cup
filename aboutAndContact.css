@@ -1,0 +1,143 @@
+body {
+  font-family: "Baskerville Old Face", Baskerville, serif;
+  background-color: #AD9066;
+  color: #7B4C3A;
+  margin: 0;
+  line-height: 2.5;
+}
+
+h1, h2, h3 {
+  font-family: "Lucida Handwriting", cursive;
+}
+
+h2, h3 {
+  color: #342923;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #342923;
+  padding: 20px;
+}
+
+header h1 {
+  color: #7B4C3A;
+  margin: 0;
+}
+
+nav a {
+  color: #D4CFCC;
+  text-decoration: none;
+  margin-right: 25px;
+}
+
+nav a:hover {
+  color: #AD9066;
+}
+
+.card {
+  background-color: #F2EEE9;
+  border: 2px solid #645840;
+  border-radius: 12px;
+  padding: 25px 30px;
+  margin: 30px 150px;
+}
+
+.card h2 {
+  color: #7B4C3A;
+  border-bottom: 2px solid #AD9066;
+  padding-bottom: 8px;
+}
+
+.card h3 {
+  color: #645840;
+  font-size: 18px;
+}
+
+.card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.card li {
+  padding: 6px 0;
+  border-bottom: 1px solid #AD9066;
+}
+
+.about-image {
+  width: 100%;
+  border-radius: 12px;
+  margin: 15px 0;
+}
+
+.demo-note {
+  font-size: 14px;
+  color: #645840;
+}
+
+.form label {
+  color: #342923;
+  font-weight: bold;
+}
+
+.form input,
+.form textarea {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #645840;
+  border-radius: 8px;
+  font-family: "Baskerville Old Face", Baskerville, serif;
+  font-size: 16px;
+}
+
+.form button {
+  margin-top: 20px;
+  background-color: #7B4C3A;
+  color: #F2EEE9;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 30px;
+  font-family: "Baskerville Old Face", Baskerville, serif;
+  font-size: 18px;
+}
+
+.form button:hover {
+  background-color: #342923;
+}
+
+footer {
+  background-color: #342923;
+  color: #D4CFCC;
+  text-align: center;
+  padding: 35px 15px;
+}
+
+footer h2 {
+  color: #AD9066;
+  font-family: "Lucida Handwriting", cursive;
+  letter-spacing: 2px;
+  margin-bottom: 8px;
+  margin-top: 40px;
+}
+
+.footer-links {
+  margin: 20px 0;
+}
+
+.footer-links a {
+  color: #D4CFCC;
+  text-decoration: none;
+  margin: 0 12px;
+}
+.footer-links a:hover {
+  color: #AD9066;
+}
+
+.copyright {
+  font-size: 12px;
+  color: #AD9066;
+  margin-top: 20px;
+}
